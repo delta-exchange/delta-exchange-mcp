@@ -10,7 +10,7 @@
 
 > *Ask about Delta Exchange India in plain English — live prices, option chains, your own positions — from Claude or your editor.*
 
-![Status: Beta][beta-badge] [![PyPI version][pypi-version-badge]][pypi-version-link]
+![Status: Deprecated][status-badge] [![PyPI version][pypi-version-badge]][pypi-version-link]
 
 [![Download for Claude Desktop][claude-desktop-badge]][claude-desktop-link] [![Add to Cursor][cursor-badge]][cursor-link] [![Install in VS Code][vs-code-badge]][vs-code-link]
 
@@ -26,11 +26,6 @@ key is allowed to do is what the assistant can do.
 > **Deprecated.** This local MCP server will reach end of support in the coming weeks. Please move
 > to the remote Delta Exchange MCP server, which needs no installation or API key:
 > [mcp.delta.exchange/docs](https://mcp.delta.exchange/docs).
-
-> [!NOTE]
-> **Beta.** Functional and used internally, but the tool surface and configuration may still
-> change. Please [open an issue](https://github.com/delta-exchange/delta-exchange-mcp/issues)
-> for bugs, missing tools, or rough edges — early reports directly shape what ships next.
 
 ## Use it — no setup
 
@@ -773,7 +768,7 @@ Please redact `api_key` / `api_secret` from any logs or screenshots before attac
 
 <!-- Badges: defined once, used in the hero and in each client's section. Gray badges jump
      to in-page install sections; colored ones act (download / deeplink). -->
-[beta-badge]: https://img.shields.io/badge/status-beta-orange?style=flat-square
+[status-badge]: https://img.shields.io/badge/status-deprecated-red?style=flat-square
 [pypi-version-badge]: https://img.shields.io/pypi/v/delta-exchange-mcp?style=flat-square
 [pypi-version-link]: https://pypi.org/project/delta-exchange-mcp/
 [cursor-badge]: https://img.shields.io/badge/Cursor-Add_Server-0098FF?style=for-the-badge&logo=cursor&logoColor=white
