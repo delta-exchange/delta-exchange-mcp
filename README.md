@@ -10,7 +10,7 @@
 
 > *Ask about Delta Exchange India in plain English — live prices, option chains, your own positions — from Claude or your editor.*
 
-![Status: Beta][beta-badge] [![PyPI version][pypi-version-badge]][pypi-version-link]
+![Status: Deprecated][status-badge] [![PyPI version][pypi-version-badge]][pypi-version-link]
 
 [![Download for Claude Desktop][claude-desktop-badge]][claude-desktop-link] [![Add to Cursor][cursor-badge]][cursor-link] [![Install in VS Code][vs-code-badge]][vs-code-link]
 
@@ -22,10 +22,13 @@ Official MCP (Model Context Protocol) server for **Delta Exchange India**: marke
 everyone, and your own account — reads and live trading alike — with an API key. What the
 key is allowed to do is what the assistant can do.
 
-> [!NOTE]
-> **Beta.** Functional and used internally, but the tool surface and configuration may still
-> change. Please [open an issue](https://github.com/delta-exchange/delta-exchange-mcp/issues)
-> for bugs, missing tools, or rough edges — early reports directly shape what ships next.
+> [!WARNING]
+> **Deprecated.** This local MCP server will reach end of support in the coming weeks. Please move
+> to the remote Delta Exchange MCP server, which needs no installation or API key:
+> [mcp.delta.exchange/docs](https://mcp.delta.exchange/docs).
+>
+> If you face any issues on the remote server, ask your agent to submit feedback to Delta Exchange,
+> or contact [Delta Exchange Support](https://www.delta.exchange/support).
 
 ## Use it — no setup
 
@@ -747,16 +750,11 @@ Maintainers: see [`RELEASING.md`](RELEASING.md) for the release procedure.
 
 ## Feedback & issues
 
-This is the first public cut and we want to make it better. Please file:
+- **On the remote server**: ask your agent to submit feedback. It goes directly to Delta Exchange.
+- **On this local version, or if you need a reply**: contact
+  [Delta Exchange Support](https://www.delta.exchange/support).
 
-- Bugs (incorrect data, signing/auth errors, crashes)
-- Missing tools or fields you'd want exposed
-- Rough edges in setup, docs, or error messages
-- Anything you'd build on top of this if a primitive existed
-
-→ [github.com/delta-exchange/delta-exchange-mcp/issues](https://github.com/delta-exchange/delta-exchange-mcp/issues)
-
-Please redact `api_key` / `api_secret` from any logs or screenshots before attaching.
+Never share your `api_key` or `api_secret`, and remove them from any logs or screenshots you send.
 
 ---
 
@@ -768,7 +766,7 @@ Please redact `api_key` / `api_secret` from any logs or screenshots before attac
 
 <!-- Badges: defined once, used in the hero and in each client's section. Gray badges jump
      to in-page install sections; colored ones act (download / deeplink). -->
-[beta-badge]: https://img.shields.io/badge/status-beta-orange?style=flat-square
+[status-badge]: https://img.shields.io/badge/status-deprecated-red?style=flat-square
 [pypi-version-badge]: https://img.shields.io/pypi/v/delta-exchange-mcp?style=flat-square
 [pypi-version-link]: https://pypi.org/project/delta-exchange-mcp/
 [cursor-badge]: https://img.shields.io/badge/Cursor-Add_Server-0098FF?style=for-the-badge&logo=cursor&logoColor=white
