@@ -22,10 +22,10 @@ Official MCP (Model Context Protocol) server for **Delta Exchange India**: marke
 everyone, and your own account — reads and live trading alike — with an API key. What the
 key is allowed to do is what the assistant can do.
 
-> [!TIP]
-> **Rather not create an API key?** The hosted [Delta Exchange MCP](https://mcp.delta.exchange/docs)
-> connects Claude, ChatGPT and other AI apps to your Delta Exchange account through a Delta
-> sign-in. This package is the local version, run with your own API key.
+> [!WARNING]
+> **Deprecated.** This local MCP server will reach end of support in the coming weeks. Please move
+> to the remote Delta Exchange MCP server, which needs no installation or API key:
+> [mcp.delta.exchange/docs](https://mcp.delta.exchange/docs).
 
 > [!NOTE]
 > **Beta.** Functional and used internally, but the tool surface and configuration may still
