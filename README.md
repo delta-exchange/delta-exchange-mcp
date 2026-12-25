@@ -26,6 +26,9 @@ key is allowed to do is what the assistant can do.
 > **Deprecated.** This local MCP server will reach end of support in the coming weeks. Please move
 > to the remote Delta Exchange MCP server, which needs no installation or API key:
 > [mcp.delta.exchange/docs](https://mcp.delta.exchange/docs).
+>
+> If you face any issues on the remote server, ask your agent to submit feedback to Delta Exchange,
+> or contact [Delta Exchange Support](https://www.delta.exchange/support).
 
 ## Use it — no setup
 
@@ -747,16 +750,11 @@ Maintainers: see [`RELEASING.md`](RELEASING.md) for the release procedure.
 
 ## Feedback & issues
 
-This is the first public cut and we want to make it better. Please file:
+- **On the remote server**: ask your agent to submit feedback. It goes directly to Delta Exchange.
+- **On this local version, or if you need a reply**: contact
+  [Delta Exchange Support](https://www.delta.exchange/support).
 
-- Bugs (incorrect data, signing/auth errors, crashes)
-- Missing tools or fields you'd want exposed
-- Rough edges in setup, docs, or error messages
-- Anything you'd build on top of this if a primitive existed
-
-→ [github.com/delta-exchange/delta-exchange-mcp/issues](https://github.com/delta-exchange/delta-exchange-mcp/issues)
-
-Please redact `api_key` / `api_secret` from any logs or screenshots before attaching.
+Never share your `api_key` or `api_secret`, and remove them from any logs or screenshots you send.
 
 ---
 
