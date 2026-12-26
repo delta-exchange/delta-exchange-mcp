@@ -98,7 +98,3 @@ def is_auth_failure(error: DeltaApiError) -> bool:
 def is_permission_failure(error: DeltaApiError) -> bool:
     """Whether valid credentials lack permission for the requested endpoint."""
     return error.code in _PERMISSION_FAILURE_CODES
-
-
-class ConfigError(Exception):
-    pass
